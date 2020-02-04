@@ -64,7 +64,7 @@ JUSTIFICATION :
 
 |Design Idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|  
-|1|1.Balancing robot|   |    |
+|1|1.Balancing ability|   |    |
 | |2.Safety| | |
 | |3.Ease of use| | |
 | |4.Portability| | |
