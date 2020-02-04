@@ -64,4 +64,4 @@ JUSTIFICATION :
 
 |Design Idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|  
-|I DONT KNOW|
+|1|Balancing robot|   |    |
