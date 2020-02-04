@@ -64,16 +64,16 @@ JUSTIFICATION :
 
 |Design Idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|  
-|1|1.Balancing ability| -9  |    |
-| |2.Safety|0 | |
-| |3.Ease of use|-9 | |
-| |4.Portability|0 | |
-| |5.Use of standard parts|6 | |
-| |6.Cost|0 | |
+|1|1.Balancing ability| -9  |Balancing ability is less as it has 2 wheels only    |
+| |2.Safety|0 |Average safety |
+| |3.Ease of use|-9 |Least convenient to use  |
+| |4.Portability|0 |Moderately easy to install and portable |
+| |5.Use of standard parts|6 |More use of standard parts |
+| |6.Cost|0 |Average cost |
 
 |Design Idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|  
-|1|1.Balancing ability| |    |
+|2|1.Balancing ability| |    |
 | |2.Safety| | |
 | |3.Ease of use| | |
 | |4.Portability| | |
@@ -82,29 +82,20 @@ JUSTIFICATION :
 
 |Design Idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|  
-|1|1.Balancing ability|   |    |
-| |2.Safety| | |
-| |3.Ease of use| | |
-| |4.Portability| | |
-| |5.Use of standard parts|| |
-| |6.Cost|| |
+|3|1.Balancing ability| 0  |Balancing ability is same as the 2nd design    |
+| |2.Safety| 0|Average safety |
+| |3.Ease of use|-9 |Less convenient to use  |
+| |4.Portability| 7|Easy to install and portable |
+| |5.Use of standard parts|-6|Least use of standard parts  |
+| |6.Cost|-12|Less cost effective |
 
 |Design Idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|  
-|1|1.Balancing ability|   |    |
-| |2.Safety| | |
-| |3.Ease of use| | |
-| |4.Portability| | |
-| |5.Use of standard parts| | |
-| |6.Cost| | |
+|4|1.Balancing ability|9   |Balancing ability is more compared to all the designs    |
+| |2.Safety| 0|Average safety |
+| |3.Ease of use|9 |More convenient to use  |
+| |4.Portability| -7|Difficult to install and its not portable |
+| |5.Use of standard parts|0 |Average use of standard parts |
+| |6.Cost| 6|More cost effective |
 
-
-|Design Idea No.|Objective|Score Given|Justification|
-|---------------|---------|-----------|-------------|  
-|1|1.Balancing ability|  |    |
-| |2.Safety| | |
-| |3.Ease of use| | |
-| |4.Portability| | |
-| |5.Use of standard parts| | |
-| |6.Cost| | |
 
