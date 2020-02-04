@@ -36,16 +36,28 @@ OBJECTIVES
 WEIGHTAGE FOR  THE STATED OBJECTIVES
 
 |OBJECTIVES|WEIGHTAGE|
-|----------|---------|       
-|1.Safety| 8 |
-|        |   |
-|2.ease of use| 9 |
+|----------|---------| 
+|1.balancing robot|9|       
+|2.Safety| 8 |
+|3.ease of use| 9 |
+|4.portability| 7 |
+|5.use of standard parts| 6 |
+|6.cost| 6 |
 
-|3.portability| 7 |
+PUGH CHART
 
-|4.use of standard parts| 6 |
+|objectives| weightage|design idea 1| design idea 2| design idea 3|design idea 4|
+|----------|----------|-------------|--------------|--------------|-------------|
+|1.balancing robot|9| -| reference| 0| + |
+|2.safety|8|0|reference|0|0|
+|3.ease of use|9|-|reference|-|+|
+|4.portability|7|0|reference|+|-|
+|5.use of standard parts|6|+|reference|-|0|
+|6.cost|6|0|reference|--|+|
+|+score| |+6|0|+7|+24|
+|-score| |-30|0|-27|-7|
+|total| | -24|0|-20|17|
 
-|5.cost| 6 |
+The best concept selected is design 4
 
 
-# pugh
