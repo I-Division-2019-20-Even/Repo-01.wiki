@@ -60,4 +60,6 @@ PUGH CHART
 
 The best concept selected is design 4
 
-
+JUSTIFICATION : 
+| Design Idea No.|  Objective  |Score Given|                 Justification                |
+|----------------|-------------|-----------|----------------------------------------------|  
