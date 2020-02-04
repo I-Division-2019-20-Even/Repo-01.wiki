@@ -64,10 +64,10 @@ JUSTIFICATION :
 
 |Design Idea No.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|  
-|1|1.Balancing ability|   |    |
-| |2.Safety| | |
-| |3.Ease of use| | |
-| |4.Portability| | |
-| |5.Use of standard parts| | |
-| |6.Cost| | |
+|1|1.Balancing ability| -9  |    |
+| |2.Safety|0 | |
+| |3.Ease of use|-9 | |
+| |4.Portability|0 | |
+| |5.Use of standard parts|6 | |
+| |6.Cost|0 | |
 
