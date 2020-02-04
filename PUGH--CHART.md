@@ -71,3 +71,40 @@ JUSTIFICATION :
 | |5.Use of standard parts|6 | |
 | |6.Cost|0 | |
 
+|Design Idea No.|Objective|Score Given|Justification|
+|---------------|---------|-----------|-------------|  
+|1|1.Balancing ability| |    |
+| |2.Safety| | |
+| |3.Ease of use| | |
+| |4.Portability| | |
+| |5.Use of standard parts| | |
+| |6.Cost|| |
+
+|Design Idea No.|Objective|Score Given|Justification|
+|---------------|---------|-----------|-------------|  
+|1|1.Balancing ability|   |    |
+| |2.Safety| | |
+| |3.Ease of use| | |
+| |4.Portability| | |
+| |5.Use of standard parts|| |
+| |6.Cost|| |
+
+|Design Idea No.|Objective|Score Given|Justification|
+|---------------|---------|-----------|-------------|  
+|1|1.Balancing ability|   |    |
+| |2.Safety| | |
+| |3.Ease of use| | |
+| |4.Portability| | |
+| |5.Use of standard parts| | |
+| |6.Cost| | |
+
+
+|Design Idea No.|Objective|Score Given|Justification|
+|---------------|---------|-----------|-------------|  
+|1|1.Balancing ability|  |    |
+| |2.Safety| | |
+| |3.Ease of use| | |
+| |4.Portability| | |
+| |5.Use of standard parts| | |
+| |6.Cost| | |
+
