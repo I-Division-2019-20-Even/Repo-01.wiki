@@ -36,15 +36,14 @@ OBJECTIVES
 WEIGHTAGE FOR  THE STATED OBJECTIVES
 
 |OBJECTIVES|WEIGHTAGE|
-|----------|---------|       
-|1.Safety| 8 |
-|        |   |
-|2.ease of use| 9 |
+|----------|---------| 
+|1.balancing ability| 9|      
+|2.Safety| 8 |
+|3.ease of use| 9 |
+|4.portability| 7 |
+|5.use of standard parts| 6 |
+|6.cost| 6 |
+gho8ikmnki
 
-|3.portability| 7 |
-
-|4.use of standard parts| 6 |
-
-|5.cost| 6 |
 
 
