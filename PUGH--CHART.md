@@ -24,7 +24,7 @@ DESIGN 4
 
 - Four wheel robot
 - It has a platform at a certain height
--
+- It can move in see-saw motion
 
 OBJECTIVES
 - Safety
