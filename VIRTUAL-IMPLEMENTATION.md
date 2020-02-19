@@ -10,3 +10,8 @@
 |5.| ARDUINO BOARD | ARDUINO MEGA 2560 | - | 1 | RS 850/- |
 
 
+electronic circuit diagrams of sub systems
+1] balancing unit
+
+
+
