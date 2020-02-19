@@ -23,6 +23,11 @@ electronic circuit diagrams of sub systems
 
 3] movement unit
 
+![circuit 3](![circuit 3 m](https://user-images.githubusercontent.com/60064592/74803546-54be8200-5303-11ea-9b91-7f86b4d4de02.png))
+
+4] final circuit
+
+
 
 
 
