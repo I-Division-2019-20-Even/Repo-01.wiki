@@ -12,7 +12,7 @@
 |7.| PLATFORM | 3 mm density | ACRYLIC SHEETS | 3 |  |
 |8.| GYRO ACCELEROMETER  MOUDULE | MPU6050 TRIPLE AXIS MODULE |  | | RS 117/- |
 |9.| SUPPORT RODS |8 mm |STAINLESS STEEL   | | |
-|10.| JUMPER WIRES | MALE TO FEMALE | | | |
+|10.| JUMPER WIRES | MALE TO FEMALE | | 40 | |
 
 
 electronic circuit diagrams of sub systems
