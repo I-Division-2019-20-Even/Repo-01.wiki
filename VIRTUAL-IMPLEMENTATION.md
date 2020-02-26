@@ -30,7 +30,8 @@ electronic circuit diagrams of sub systems
 ![final circuit](![final circuit](https://user-images.githubusercontent.com/60064592/74803636-a404b280-5303-11ea-9307-d23bc07dd5a0.png))
 
 # FLOW CHART
-## FLOW 2
+## FLOW 1
+![flow chart 1](![FLOW 1](https://user-images.githubusercontent.com/60023380/75316845-6d431500-588c-11ea-892d-c47f674b1eed.png))
 
 
 
