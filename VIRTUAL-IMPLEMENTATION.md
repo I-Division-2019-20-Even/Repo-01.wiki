@@ -31,7 +31,8 @@ electronic circuit diagrams of sub systems
 
 # FLOW CHART
 ## FLOW 2
-![2](![FLOW](https://user-images.githubusercontent.com/59829289/74805591-8e928700-5309-11ea-8aac-6b02503a7020.png))
+
+
 
 
 
