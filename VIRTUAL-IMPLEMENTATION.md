@@ -38,9 +38,13 @@
 
 ![FLOW 1](https://user-images.githubusercontent.com/60023380/75316845-6d431500-588c-11ea-892d-c47f674b1eed.png)
 
-### OBSTACLE DETECTING UNIT
+### MOVEMENT UNIT
 
 ![FLOW](https://user-images.githubusercontent.com/59829289/75316992-db87d780-588c-11ea-828e-a01cac7d5522.png)
+
+# 3D MODEL OF SUB SYSTEMS
+
+### BALANCING UNIT
 
 
 
