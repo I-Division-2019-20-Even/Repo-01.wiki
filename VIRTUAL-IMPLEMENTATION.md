@@ -59,3 +59,25 @@
 ### FINAL CIRCUIT
 
 ![Screenshot (56)](https://user-images.githubusercontent.com/59829289/75666719-52add900-5c9c-11ea-9428-91161a0c12ab.png)
+
+# DATA SHEET
+
+MPU6050 - Accelerometer and Gyroscope Module
+
+![](https://components101.com/sites/default/files/component_pin/MPU6050-Pinout.png)
+
+MPU6050 Features
+* MEMS 3-aixs accelerometer and 3-axis gyroscope values combined
+* Power Supply: 3-5V
+* Communication : I2C protocol
+* Built-in 16-bit ADC provides high accuracy
+* Built-in DMP provides high computational power
+* Can be used to interface with other IIC devices like magnetometer
+* Configurable IIC Address
+* In-built Temperature sensor
+
+### Where to Use MPU6050
+
+The MPU6050 is a Micro Electro-Mechanical Systems (MEMS) which consists of a 3-axis Accelerometer and 3-axis Gyroscope inside it. This helps us to measure acceleration, velocity, orientation, displacement and many other motion related parameter of a system or object. This module also has a (DMP) Digital Motion Processor inside it which is powerful enough to perform complex calculation and thus free up the work for Microcontroller.
+
+The module also have two auxiliary pins which can be used to interface external IIC modules like an magnetometer, however it is optional. Since the IIC address of the module is configurable more than one MPU6050 sensor can be interfaced to a Microcontroller using the AD0 pin. This module also has well documented and revised libraries available hence it’s very easy to use with famous platforms like Arduino. So if you are looking for a sensor to control motion for your RC Car, Drone, Self balancing Robot, Humanoid, Biped or something like that then this sensor might be the right choice for you.
