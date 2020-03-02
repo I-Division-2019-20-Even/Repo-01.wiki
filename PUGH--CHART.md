@@ -1,12 +1,13 @@
 DESIGN 1
 
-
+![IMG-20200302-WA0010](https://user-images.githubusercontent.com/59829289/75668610-91915e00-5c9f-11ea-999c-84a640a83001.jpg)
 
 - Two wheel robot
 - It has two platforms
 - This robot uses 
 
 DESIGN 2
+
 
 
 - Two wheel robot
