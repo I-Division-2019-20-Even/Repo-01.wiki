@@ -24,6 +24,8 @@ DESIGN 3
 
 DESIGN 4
 
+![IMG-20200302-WA0013](https://user-images.githubusercontent.com/59829289/75668612-91915e00-5c9f-11ea-82a2-179c5ffb35f5.jpg)
+
 - Four wheel robot
 - It has a platform at a certain height
 - It can move in see-saw motion
