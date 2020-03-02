@@ -16,6 +16,7 @@ DESIGN 2
 
 DESIGN 3
 
+![IMG-20200302-WA0012](https://user-images.githubusercontent.com/59829289/75668611-91915e00-5c9f-11ea-8dae-b8ac75ea62db.jpg)
 
 - Four wheel robot
 - This robot has IR sensors to sense the obstacles
