@@ -16,19 +16,19 @@
 
 # ELECTRONIC CIRCUIT DIAGRAMS OF SUB SYSTEMS
 
-### 1] BALANCING UNIT
+### BALANCING UNIT
 
 ![circuit 1 b](https://user-images.githubusercontent.com/60064592/74802691-9b5ead00-5300-11ea-9463-17e54c27b32a.png)
 
-### 2] OBSTACLE DETECTING UNIT
+### OBSTACLE DETECTING UNIT
 
 ![circuit 2 oi](https://user-images.githubusercontent.com/60064592/74802913-3a83a480-5301-11ea-969d-d250e2da0a92.png)
 
-### 3] MOVEMENT UNIT
+### MOVEMENT UNIT
 
 ![circuit 3 m](https://user-images.githubusercontent.com/60064592/74803546-54be8200-5303-11ea-9b91-7f86b4d4de02.png)
 
-### 4] FINAL CIRCUIT
+### FINAL CIRCUIT
 
 ![final circuit](https://user-images.githubusercontent.com/60064592/74803636-a404b280-5303-11ea-9307-d23bc07dd5a0.png)
 
@@ -46,8 +46,13 @@
 
 ### BALANCING UNIT
 
-(![Screenshot (60)](https://user-images.githubusercontent.com/59829289/75666540-fea2f480-5c9b-11ea-8c22-9db468f0eee1.png))
+![Screenshot (60)](https://user-images.githubusercontent.com/59829289/75666540-fea2f480-5c9b-11ea-8c22-9db468f0eee1.png)
 
 ### MOVEMENT UNIT
 
+
+
+### FINAL CIRCUIT
+
+![Screenshot (56)](https://user-images.githubusercontent.com/59829289/75666719-52add900-5c9c-11ea-9428-91161a0c12ab.png)
 
