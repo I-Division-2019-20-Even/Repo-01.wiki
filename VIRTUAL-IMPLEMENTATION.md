@@ -42,6 +42,10 @@
 
 ![FLOW](https://user-images.githubusercontent.com/59829289/75316992-db87d780-588c-11ea-828e-a01cac7d5522.png)
 
+### OBSTACLE DETECTING UNIT
+
+
+
 # 3D MODEL OF SUB SYSTEMS
 
 ### BALANCING UNIT
@@ -55,4 +59,3 @@
 ### FINAL CIRCUIT
 
 ![Screenshot (56)](https://user-images.githubusercontent.com/59829289/75666719-52add900-5c9c-11ea-9428-91161a0c12ab.png)
-
