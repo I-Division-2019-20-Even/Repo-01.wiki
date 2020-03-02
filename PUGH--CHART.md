@@ -8,7 +8,7 @@ DESIGN 1
 
 DESIGN 2
 
-
+![IMG-20200302-WA0011](https://user-images.githubusercontent.com/59829289/75668616-9229f480-5c9f-11ea-8ea9-67b2d1e1c9ab.jpg)
 
 - Two wheel robot
 - It has a circular platform and is small in height
