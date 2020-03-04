@@ -122,3 +122,5 @@ Current Consumption:at 3.3V : ~23 mA,at 5.0V: ~43 mA
 Active output level: Outputs Low logic level when obstacle is detected
 on board Obstacle Detection LED indicator
 
+![SERVO data sheet](![SERVO1](https://user-images.githubusercontent.com/60073394/75844729-f0201e80-5dfc-11ea-8c3d-c72c9725db7a.png))
+
