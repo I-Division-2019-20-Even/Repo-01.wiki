@@ -124,4 +124,6 @@ Active output level: Outputs Low logic level when obstacle is detected
 on board Obstacle Detection LED indicator
 
 
+![SERVO1](https://user-images.githubusercontent.com/60073394/75845015-d6330b80-5dfd-11ea-80e6-07ed34967db4.png)
+
 
