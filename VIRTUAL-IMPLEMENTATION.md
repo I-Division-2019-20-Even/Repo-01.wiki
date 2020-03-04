@@ -26,11 +26,10 @@
 
 ### MOVEMENT UNIT
 
-![2](https://user-images.githubusercontent.com/59829289/75844430-f95cbb80-5dfb-11ea-8088-ed29fd0c36ae.png)
 
 ### FINAL CIRCUIT
 
-
+![1](https://user-images.githubusercontent.com/59829289/75844517-480a5580-5dfc-11ea-91d1-58cb2e809dbd.png)
 
 # FLOW CHART OF SUB SYSTEMS
 
