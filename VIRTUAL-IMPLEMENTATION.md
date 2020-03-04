@@ -5,7 +5,7 @@
 |-----|-------------------|----------------|-------------|-----|
 |1.| MAIN BODY | 10 mm density| FOAM SHEET | 2 |  
 |2.| WHEELS | DC MOTOR WHEELS 8 CM DIAMETER | RUBBER/HARDEN PLASTIC | 4 | 
-|3.| DC MOTOR | 300 RPM DC MOTOR | - | 4 |  
+|3.| DC MOTOR | 30 RPM DC MOTOR | - | 4 |  
 |4.| SERVO MOTOR | SG 90 TOWER PRO MICRO SERVO MOTOR | - | 2 | 
 |5.| ARDUINO BOARD | ARDUINO MEGA 2560 | - | 1 | 
 |6.| BREAD BOARD | | | 1 | 
