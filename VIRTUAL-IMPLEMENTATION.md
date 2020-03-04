@@ -108,3 +108,17 @@ Rotation/Support:Bushing
 
 Pulse Width:500-2400 µs
 
+### IR Sensor:
+Infrared Obstacle Sensor Module has builtin IR transmitter and IR receiver that sends out IR energy and looks for reflected IR energy to detect the presence of any obstacle in front of the sensor module. The module has on board potentiometer that lets the user adjust the detection range. The sensor has a very good and stable response even in ambient light or in complete darkness.
+
+Specifications:
+
+Operating Voltage: 3.0V – 5.0V
+
+Detection range: 2cm – 30cm (Adjustable using potentiometer)
+
+Current Consumption:at 3.3V : ~23 mA,at 5.0V: ~43 mA
+
+Active output level: Outputs Low logic level when obstacle is detected
+on board Obstacle Detection LED indicator
+
