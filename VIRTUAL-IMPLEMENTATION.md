@@ -58,7 +58,7 @@
 
 ### FINAL CIRCUIT
 
-![Screenshot (56)](https://user-images.githubusercontent.com/59829289/75666719-52add900-5c9c-11ea-9428-91161a0c12ab.png)
+![4](https://user-images.githubusercontent.com/60023380/76384438-da72a200-6384-11ea-9146-36c4bfdb7475.jpeg)
 
 # DATA SHEET
 
