@@ -36,7 +36,7 @@
 
 ### BALANCING UNIT
 
-![FLOW 1](https://user-images.githubusercontent.com/60023380/75316845-6d431500-588c-11ea-892d-c47f674b1eed.png)
+
 
 ### MOVEMENT UNIT
 
