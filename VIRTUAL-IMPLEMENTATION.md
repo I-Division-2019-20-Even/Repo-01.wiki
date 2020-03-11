@@ -50,12 +50,14 @@
 
 ### BALANCING UNIT
 
-![Screenshot (60)](https://user-images.githubusercontent.com/59829289/75666540-fea2f480-5c9b-11ea-8c22-9db468f0eee1.png)
-
-![ABC](![8](https://user-images.githubusercontent.com/60023380/76386174-c7160580-6389-11ea-8230-e1a3ae509e6a.jpeg))
-
-![](![9](https://user-images.githubusercontent.com/60023380/76386348-53282d00-638a-11ea-8b0c-27b2b1a254d1.jpeg))
-
+![1 6](https://user-images.githubusercontent.com/59829289/76390350-452ada00-6393-11ea-8bda-3eb6feab7a29.png) 
+ ![1 7](https://user-images.githubusercontent.com/59829289/76390369-4b20bb00-6393-11ea-8a93-715235ccba2e.png) 
+ ![1 5](https://user-images.githubusercontent.com/59829289/76390381-507e0580-6393-11ea-9f02-5186d82e3d2f.png)  
+![1 1](https://user-images.githubusercontent.com/59829289/76390402-596ed700-6393-11ea-8433-59036a8fe9fb.png) 
+ ![1 2](https://user-images.githubusercontent.com/59829289/76390425-61c71200-6393-11ea-9b4f-c9e4f95e02a7.png)  
+![1 3](https://user-images.githubusercontent.com/59829289/76390441-68558980-6393-11ea-85b2-f06e19f5ad8b.png) 
+ ![1 4](https://user-images.githubusercontent.com/59829289/76390531-98049180-6393-11ea-8278-84e5906d4628.png) 
+ ![1 8](https://user-images.githubusercontent.com/59829289/76390464-73101e80-6393-11ea-9ea6-252eefa05dff.png)
 
 ### MOVEMENT UNIT
 
