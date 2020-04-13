@@ -14,7 +14,7 @@
 |9.| JUMPER WIRES | MALE TO FEMALE | | 40 | 
 |10.| IR SENSOR|IR INFRARED OBSTACLE AVOIDANCE SENSOR MODULE||1|
 
-# ELECTRONIC CIRCUIT DIAGRAMS OF SUB SYSTEMS
+## ELECTRONIC CIRCUIT DIAGRAMS OF SUB SYSTEMS
 
 ### BALANCING UNIT
 
@@ -32,7 +32,7 @@
 
 ![1](https://user-images.githubusercontent.com/59829289/75844517-480a5580-5dfc-11ea-91d1-58cb2e809dbd.png)
 
-# FLOW CHART OF SUB SYSTEMS
+## FLOW CHART OF SUB SYSTEMS
 
 ### BALANCING UNIT
 
@@ -46,28 +46,35 @@
 
 ![Untitled](https://user-images.githubusercontent.com/60023380/75667682-12e7f100-5c9e-11ea-924a-14d2dd564ec3.png)
 
-# 3D MODEL OF SUB SYSTEMS
+## 3D MODEL OF SUB SYSTEMS
 
 ### BALANCING UNIT
 
-![1 6](https://user-images.githubusercontent.com/59829289/76390350-452ada00-6393-11ea-8bda-3eb6feab7a29.png) 
- ![1 7](https://user-images.githubusercontent.com/59829289/76390369-4b20bb00-6393-11ea-8a93-715235ccba2e.png) 
- ![1 5](https://user-images.githubusercontent.com/59829289/76390381-507e0580-6393-11ea-9f02-5186d82e3d2f.png)  
-![1 1](https://user-images.githubusercontent.com/59829289/76390402-596ed700-6393-11ea-8433-59036a8fe9fb.png) 
- ![1 2](https://user-images.githubusercontent.com/59829289/76390425-61c71200-6393-11ea-9b4f-c9e4f95e02a7.png)  
+![4](https://user-images.githubusercontent.com/59829289/79142182-b74e6e80-7dd8-11ea-8695-51f116b6badd.png) 
 ![1 3](https://user-images.githubusercontent.com/59829289/76390441-68558980-6393-11ea-85b2-f06e19f5ad8b.png) 
- ![1 4](https://user-images.githubusercontent.com/59829289/76390531-98049180-6393-11ea-8278-84e5906d4628.png) 
+
+### CHASSI
+
+ ![1 2](https://user-images.githubusercontent.com/59829289/76390425-61c71200-6393-11ea-9b4f-c9e4f95e02a7.png)  
+### MOTORS
+ ![1 5](https://user-images.githubusercontent.com/59829289/76390381-507e0580-6393-11ea-9f02-5186d82e3d2f.png)   
+![1 4](https://user-images.githubusercontent.com/59829289/76390531-98049180-6393-11ea-8278-84e5906d4628.png)
+### NUT AND BOLT
+![1 6](https://user-images.githubusercontent.com/59829289/76390350-452ada00-6393-11ea-8bda-3eb6feab7a29.png)  
  ![1 8](https://user-images.githubusercontent.com/59829289/76390464-73101e80-6393-11ea-9ea6-252eefa05dff.png)
+### PLATFORM
+![3](https://user-images.githubusercontent.com/59829289/79142187-bb7a8c00-7dd8-11ea-898f-4415db4119a1.png) 
 
 ### MOVEMENT UNIT
+![1 1](https://user-images.githubusercontent.com/59829289/76390402-596ed700-6393-11ea-8433-59036a8fe9fb.png) 
 
-![Untitled](https://user-images.githubusercontent.com/59829289/75667249-57bf5800-5c9d-11ea-9dd3-4bb61f65bb13.png)
+![Screenshot (138)](https://user-images.githubusercontent.com/59829289/79142197-c03f4000-7dd8-11ea-811f-faed0e725cbd.png)
 
 ### FINAL UNIT
 
 ![4](https://user-images.githubusercontent.com/60023380/76384438-da72a200-6384-11ea-9146-36c4bfdb7475.jpeg)
 
-# DATA SHEET
+## DATA SHEET
 
 MPU6050 - Accelerometer and Gyroscope Module
 
