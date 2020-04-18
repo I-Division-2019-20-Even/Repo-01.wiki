@@ -17,3 +17,11 @@
 ![circuit 1 b](https://user-images.githubusercontent.com/60064592/74802691-9b5ead00-5300-11ea-9463-17e54c27b32a.png)
 
 ## BILLING OF MATERIALS  :-
+## BILLING CHART
+| S.NO |  COMPONENTS | DESCRIPTION | MATERIALS OF WHICH COMPONENTS ARE MADE | QUANTITY |
+|-----|-------------------|----------------|-------------|-----|
+|1.| MAIN BODY | 10 mm density| FOAM SHEET | 2 |   
+|2.| SERVO MOTOR | SG 90 TOWER PRO MICRO SERVO MOTOR | - | 2 | 
+|3.| PLATFORM | 3 mm density | ACRYLIC SHEETS | 3 |  
+|4.| JUMPER WIRES | MALE TO FEMALE | | 10 | 
+
