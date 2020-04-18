@@ -15,3 +15,5 @@
 ## CIRCUIT DIAGRAM  :-
 
 ![circuit 1 b](https://user-images.githubusercontent.com/60064592/74802691-9b5ead00-5300-11ea-9463-17e54c27b32a.png)
+
+## BILLING OF MATERIALS  :-
