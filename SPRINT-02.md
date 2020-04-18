@@ -20,7 +20,7 @@
 ## BILLING CHART
 | S.NO |  COMPONENTS | DESCRIPTION | MATERIALS OF WHICH COMPONENTS ARE MADE | QUANTITY |
 |-----|-------------------|----------------|-------------|-----|
-|1.| MAIN BODY | 10 mm density| FOAM SHEET | 2 |   
+|1.| GYRO ACCELEROMETER  MOUDULE | MPU6050 TRIPLE AXIS MODULE |  |   
 |2.| SERVO MOTOR | SG 90 TOWER PRO MICRO SERVO MOTOR | - | 2 | 
 |3.| PLATFORM | 3 mm density | ACRYLIC SHEETS | 3 |  
 |4.| JUMPER WIRES | MALE TO FEMALE | | 10 | 
