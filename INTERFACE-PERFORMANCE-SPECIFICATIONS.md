@@ -31,13 +31,13 @@
 |Data Interaction|
 |Spatial Interaction|
 
-|BALANCING UNIT| MOVEMENT UNIT | OBSTACLE DETECTING UNIT|
+|MOVEMENT UNIT| BALANCING UNIT | OBSTACLE DETECTING UNIT|
 |-------------|----------------|------------------------|
-|Material Interaction|
+|Material Interaction| 
 |Data Interaction|
 |Spatial Interaction|
 
-|BALANCING UNIT| MOVEMENT UNIT | OBSTACLE DETECTING UNIT|
+|OBSTACLE DETECTING UNIT| MOVEMENT UNIT | BALANCING UNIT|
 |-------------|----------------|------------------------|
 |Material Interaction|
 |Data Interaction|
